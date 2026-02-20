@@ -1,8 +1,8 @@
 import bcrypt from 'bcrypt';
 import jwt from 'jsonwebtoken';
-import { User } from '../domain/User';
-import { UserRepository } from '../repositories/UserRepository';
-import { config } from '../config/environment';
+import { User } from './domain/User';
+import { UserRepository } from './repositories/UserRepository';
+import { config } from './config/environment';
 
 /**
  * AuthService
